@@ -1,0 +1,2 @@
+![javascript](https://img.shields.io/badge/-javascript-F7DF1E?style=flat&logo=javascript&labelColor=545454)
+![cucumber](https://img.shields.io/badge/-cucumber-23D96C?style=flat&logo=cucumber&labelColor=FFFFFF)
